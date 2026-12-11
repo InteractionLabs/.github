@@ -1,0 +1,3 @@
+# Org-level Octo STS trust policies grant tokens across repositories.
+/.github/chainguard/ @InteractionLabs/eng-infra-team
+/.github/CODEOWNERS @InteractionLabs/eng-infra-team
